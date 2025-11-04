@@ -1,0 +1,139 @@
+.hide mobile{
+    display: none;
+}
+body
+ {
+    background-color:white;
+    margin: 0;
+    font-family: 'inter';
+}
+
+.wrapper {
+    margin: 2em;
+}
+header {
+display: flex;
+justify-content: space-between;
+}
+nav ul{
+    background-color: white;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    margin: 0;
+    list-style: none;
+    width:40%;
+    text-align: right;
+    padding: 2em;
+    transform: translateX(100%);
+    
+  li{
+    margin: 1em 0;
+    &:nth-of-type(1){
+        margin-bottom: 4em;
+    }
+    a{
+        color: black;
+        text text-decoration: none;
+        font-weight: bold;
+        font-size: 1.4rem;
+        &:hover{
+            color:rgb(116, 13, 211);
+            text-decoration: underline;
+        }
+    }
+  }  
+    
+}
+hi p{
+    margin-top: 3em;
+    text-align: center;
+    margin-bottom: 34px;
+}
+hi{
+    margin: 3em;
+}
+p{
+
+    font-weight: bold;
+    
+}
+    .project {
+        background-color:palevioletred;
+        padding: 2em;
+        width: 80px;
+        text-align: center;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.3rem;
+        color: black;
+        border-radius: 5em;
+        position: relative;
+        margin-left: 50%;
+        margin-right: 50%;
+
+    }
+    .computer {
+        position: relative;
+        height: 300px;
+        width: 100%;
+        margin-top: 6em;
+
+        
+        img {
+            width: 30%;
+            position: absolute;
+            left: 30%;
+            transform: translateX(-30%);
+        }
+        .inner, .outer {
+            position: absolute;
+            border: 30%;
+            left: 30%;
+            top: 30%;
+            transform: translate(-30%, -30%);
+
+        }
+        
+    
+    }
+
+      .outer {
+        background-color: pink;
+        width: 400px;
+        height: 400px;
+        z-index: -2;  
+        border-radius: 10px;
+
+    }
+    @media {
+        min-height: 750px;
+        .wrapper{
+            margin: 0 4em;
+        }
+        .hide-desktop{
+            display: none;
+
+        }
+        .hide-mobile{
+            display: block;
+        }
+        .header-left{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1em;
+
+        }
+        nav ul{
+            position: unset;
+            background: none;
+            display: flex;
+            gap: 2em;
+            height: auto;
+            width: auto;
+            transform: translateX(0%);
+        }
+    }
